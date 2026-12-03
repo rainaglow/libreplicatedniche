@@ -44,12 +44,6 @@ void digit_sum() {
     (void)total;
 }
 
-void text_length() {
-    std::string text = "cascade";
-    std::size_t n = text.size();
-    (void)n;
-}
-
 void char_frequency() {
     std::string text = "banana";
     int count = 0;
@@ -86,8 +80,9 @@ void count_multiples() {
 }
 
 extern "C" int calm_ember();
-extern "C" void still_thicket();
-extern "C" void prime_delta();
+extern "C" void vivid_vale();
+extern "C" void vivid_meadow();
+extern "C" void prime_thicket();
 
 int main() {
     text_contains();
@@ -95,12 +90,12 @@ int main() {
     merge_text();
     mod_cycle();
     digit_sum();
-    text_length();
     char_frequency();
     digit_product();
     collect_triples();
     count_multiples();
-    still_thicket();
-    prime_delta();
+    vivid_vale();
+    vivid_meadow();
+    prime_thicket();
     return calm_ember();
 }
