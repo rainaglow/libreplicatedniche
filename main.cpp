@@ -34,20 +34,34 @@ void mod_cycle() {
     (void)acc;
 }
 
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
 extern "C" int calm_ember();
-extern "C" void noble_grove();
-extern "C" void silver_quartz();
-extern "C" void clever_summit();
-extern "C" void frost_haven();
+extern "C" void lucid_hollow();
+extern "C" void mellow_fjord();
 
 int main() {
     text_contains();
     double_value();
     merge_text();
     mod_cycle();
-    noble_grove();
-    silver_quartz();
-    clever_summit();
-    frost_haven();
+    digit_sum();
+    text_length();
+    lucid_hollow();
+    mellow_fjord();
     return calm_ember();
 }
