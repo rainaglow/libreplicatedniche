@@ -69,10 +69,25 @@ void digit_product() {
     (void)product;
 }
 
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int calm_ember();
-extern "C" void ivory_quartz();
-extern "C" void mellow_beacon();
-extern "C" void serene_thicket();
+extern "C" void still_thicket();
+extern "C" void prime_delta();
 
 int main() {
     text_contains();
@@ -83,8 +98,9 @@ int main() {
     text_length();
     char_frequency();
     digit_product();
-    ivory_quartz();
-    mellow_beacon();
-    serene_thicket();
+    collect_triples();
+    count_multiples();
+    still_thicket();
+    prime_delta();
     return calm_ember();
 }
