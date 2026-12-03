@@ -50,9 +50,29 @@ void text_length() {
     (void)n;
 }
 
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
 extern "C" int calm_ember();
-extern "C" void lucid_hollow();
-extern "C" void mellow_fjord();
+extern "C" void ivory_quartz();
+extern "C" void mellow_beacon();
+extern "C" void serene_thicket();
 
 int main() {
     text_contains();
@@ -61,7 +81,10 @@ int main() {
     mod_cycle();
     digit_sum();
     text_length();
-    lucid_hollow();
-    mellow_fjord();
+    char_frequency();
+    digit_product();
+    ivory_quartz();
+    mellow_beacon();
+    serene_thicket();
     return calm_ember();
 }
