@@ -79,10 +79,24 @@ void count_multiples() {
     (void)count;
 }
 
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
 extern "C" int calm_ember();
-extern "C" void vivid_vale();
-extern "C" void vivid_meadow();
-extern "C" void prime_thicket();
+extern "C" void mellow_delta();
+extern "C" void verdant_kite();
+extern "C" void sable_thicket();
+extern "C" void radiant_spruce();
 
 int main() {
     text_contains();
@@ -94,8 +108,11 @@ int main() {
     digit_product();
     collect_triples();
     count_multiples();
-    vivid_vale();
-    vivid_meadow();
-    prime_thicket();
+    text_length();
+    binomial_small();
+    mellow_delta();
+    verdant_kite();
+    sable_thicket();
+    radiant_spruce();
     return calm_ember();
 }
